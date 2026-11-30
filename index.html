@@ -6,7 +6,7 @@
 <title>張瓊安的 AI 特助團隊</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;display=swap">
 <style>
   :root {
     --bg: #0a0e1a;
@@ -194,16 +194,12 @@
   }
   .card.highlight:hover { border-color: rgba(99,102,241,0.7); box-shadow: 0 8px 32px var(--glow); }
 
-  .card.yellow { }
   .card.yellow:hover { border-color: rgba(245,158,11,0.5); box-shadow: 0 8px 32px rgba(245,158,11,0.1); }
 
-  .card.green { }
   .card.green:hover { border-color: rgba(16,185,129,0.5); box-shadow: 0 8px 32px rgba(16,185,129,0.1); }
 
-  .card.cyan { }
   .card.cyan:hover { border-color: rgba(34,211,238,0.5); box-shadow: 0 8px 32px rgba(34,211,238,0.1); }
 
-  .card.red { }
   .card.red:hover { border-color: rgba(244,63,94,0.5); box-shadow: 0 8px 32px rgba(244,63,94,0.1); }
 
   /* Card glow accent line top */
@@ -433,18 +429,18 @@
   <!-- 指揮官 -->
   <div class="section">
     <div class="section-title">
-      <span style="background:#6366f1;"></span>
+      <span style="background:#6366f1;" aria-hidden="true"></span>
       指揮官
     </div>
     <div class="cards-grid">
       <div class="card big highlight">
         <div class="card-accent" style="background: linear-gradient(90deg, #6366f1, #22d3ee);"></div>
         <div class="card-header">
-          <div class="avatar" style="background: linear-gradient(135deg, #1e1b4b, #312e81);">🧠</div>
+          <div class="avatar" style="background: linear-gradient(135deg, #1e1b4b, #312e81);" aria-hidden="true">🧠</div>
           <div class="card-title-group">
             <div class="card-name">小特助 CC</div>
             <div class="card-role">
-              <div class="status-dot"></div>
+              <div class="status-dot" role="img" aria-label="狀態：正常運作"></div>
               主力特助 · 全能指揮 &nbsp;
               <span class="model-tag">Claude Opus</span>
             </div>
@@ -490,7 +486,7 @@
   <!-- 專責機器人 -->
   <div class="section">
     <div class="section-title">
-      <span style="background:#22d3ee;"></span>
+      <span style="background:#22d3ee;" aria-hidden="true"></span>
       專責 AI 員工
     </div>
     <div class="cards-grid">
@@ -499,11 +495,11 @@
       <div class="card cyan">
         <div class="card-accent" style="background: linear-gradient(90deg, #0e7490, #22d3ee);"></div>
         <div class="card-header">
-          <div class="avatar" style="background: linear-gradient(135deg, #083344, #164e63);">🩺</div>
+          <div class="avatar" style="background: linear-gradient(135deg, #083344, #164e63);" aria-hidden="true">🩺</div>
           <div class="card-title-group">
             <div class="card-name">Doctor</div>
             <div class="card-role">
-              <div class="status-dot"></div>
+              <div class="status-dot" role="img" aria-label="狀態：正常運作"></div>
               系統醫生 · 自動修復 &nbsp;
               <span class="model-tag">Claude Opus</span>
             </div>
@@ -523,11 +519,11 @@
       <div class="card">
         <div class="card-accent" style="background: linear-gradient(90deg, #7c3aed, #a78bfa);"></div>
         <div class="card-header">
-          <div class="avatar" style="background: linear-gradient(135deg, #2e1065, #4c1d95);">📋</div>
+          <div class="avatar" style="background: linear-gradient(135deg, #2e1065, #4c1d95);" aria-hidden="true">📋</div>
           <div class="card-title-group">
             <div class="card-name">秘書 SEC</div>
             <div class="card-role">
-              <div class="status-dot"></div>
+              <div class="status-dot" role="img" aria-label="狀態：正常運作"></div>
               行政秘書 · 訊息彙整 &nbsp;
               <span class="model-tag">Claude Sonnet</span>
             </div>
@@ -547,11 +543,11 @@
       <div class="card yellow">
         <div class="card-accent" style="background: linear-gradient(90deg, #92400e, #f59e0b);"></div>
         <div class="card-header">
-          <div class="avatar" style="background: linear-gradient(135deg, #451a03, #78350f);">💰</div>
+          <div class="avatar" style="background: linear-gradient(135deg, #451a03, #78350f);" aria-hidden="true">💰</div>
           <div class="card-title-group">
             <div class="card-name">簡家財務</div>
             <div class="card-role">
-              <div class="status-dot amber"></div>
+              <div class="status-dot amber" role="img" aria-label="狀態：部分功能待補或測試中"></div>
               家庭財務顧問 &nbsp;
               <span class="model-tag">Claude Sonnet</span>
             </div>
@@ -571,11 +567,11 @@
       <div class="card green">
         <div class="card-accent" style="background: linear-gradient(90deg, #064e3b, #10b981);"></div>
         <div class="card-header">
-          <div class="avatar" style="background: linear-gradient(135deg, #022c22, #064e3b);">🛒</div>
+          <div class="avatar" style="background: linear-gradient(135deg, #022c22, #064e3b);" aria-hidden="true">🛒</div>
           <div class="card-title-group">
             <div class="card-name">LINE 採購請款</div>
             <div class="card-role">
-              <div class="status-dot"></div>
+              <div class="status-dot" role="img" aria-label="狀態：正常運作"></div>
               採購流程自動化 &nbsp;
               <span class="model-tag">Claude Sonnet</span>
             </div>
@@ -597,7 +593,7 @@
   <!-- 自動化引擎 -->
   <div class="section">
     <div class="section-title">
-      <span style="background:#f59e0b;"></span>
+      <span style="background:#f59e0b;" aria-hidden="true"></span>
       自動化引擎
     </div>
     <div class="cards-grid">
@@ -606,11 +602,11 @@
       <div class="card yellow">
         <div class="card-accent" style="background: linear-gradient(90deg, #f59e0b, #fbbf24);"></div>
         <div class="card-header">
-          <div class="avatar" style="background: linear-gradient(135deg, #451a03, #92400e);">⚙️</div>
+          <div class="avatar" style="background: linear-gradient(135deg, #451a03, #92400e);" aria-hidden="true">⚙️</div>
           <div class="card-title-group">
             <div class="card-name">n8n 工作流引擎</div>
             <div class="card-role">
-              <div class="status-dot"></div>
+              <div class="status-dot" role="img" aria-label="狀態：正常運作"></div>
               自動化調度中樞 &nbsp;
               <span class="model-tag">n8n 2.23.2</span>
             </div>
@@ -631,11 +627,11 @@
       <div class="card">
         <div class="card-accent" style="background: linear-gradient(90deg, #374151, #6b7280);"></div>
         <div class="card-header">
-          <div class="avatar" style="background: linear-gradient(135deg, #111827, #1f2937);">🎙️</div>
+          <div class="avatar" style="background: linear-gradient(135deg, #111827, #1f2937);" aria-hidden="true">🎙️</div>
           <div class="card-title-group">
             <div class="card-name">Plaud 語音轉錄</div>
             <div class="card-role">
-              <div class="status-dot"></div>
+              <div class="status-dot" role="img" aria-label="狀態：正常運作"></div>
               錄音轉文字 API &nbsp;
               <span class="model-tag">Node API</span>
             </div>
@@ -657,7 +653,7 @@
   <!-- 基礎設施 -->
   <div class="section">
     <div class="section-title">
-      <span style="background:#10b981;"></span>
+      <span style="background:#10b981;" aria-hidden="true"></span>
       基礎設施
     </div>
     <div class="infra-card">
