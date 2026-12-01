@@ -127,6 +127,12 @@ class TestPageIdentity(unittest.TestCase):
     def test_no_telegram_mention(self):
         self.assertNotRegex(self.html, r"(?i)telegram", "對話入口已改 Discord，頁面不該再提 Telegram")
 
+    def test_no_retired_staff_listed(self):
+        # 簡家財務 Bot 2026-10-02 停用（launchd disabled、無程序；vault Claude_Bot集群架構），名冊不再列
+        names = [n for ns in self.page.cards.values() for n in ns]
+        for retired in ("簡家財務",):
+            self.assertNotIn(retired, names, f"{retired} 已停用，名冊不該再列")
+
     def test_static_page_has_no_script(self):
         self.assertEqual(self.page.scripts, 0, "名冊頁應為純靜態頁，不該有 <script>")
 
